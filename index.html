@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human-Governed Virtual Lab — Computational Systems Oncology</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🧠</span>
+                <span class="logo-text">Virtual Lab</span>
+            </a>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#architecture">Architecture</a></li>
+                    <li><a href="#workflow">Workflow</a></li>
+                    <li><a href="#agents">Agents</a></li>
+                    <li><a href="#download">Download</a></li>
+                </ul>
+            </nav>
+            <a href="#download" class="btn btn-primary">Get Started</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Human-Governed<br>
+                <span class="accent">Multi-Agent</span><br>
+                AI Virtual Laboratory</h1>
+                <p class="hero-subtitle">for Computational Systems Oncology</p>
+                <div class="hero-badges">
+                    <span class="badge">Human-Governed</span>
+                    <span class="badge">Multi-Agent Systems</span>
+                    <span class="badge">Computational Oncology</span>
+                    <span class="badge">Standalone Framework</span>
+                </div>
+                <a href="#download" class="btn btn-secondary">Explore Repository</a>
+            </div>
+            <div class="hero-image">
+                <svg class="lab-diagram" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#0d0d1d;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1a1a3e;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="800" height="400" fill="url(#grad1)" />
+                    <!-- Agent clusters -->
+                    <g class="agent-cluster" transform="translate(120, 180)">
+                        <circle cx="0" cy="0" r="14" fill="#e94560" />
+                        <circle cx="35" cy="0" r="14" fill="#e94560" />
+                        <circle cx="70" cy="0" r="14" fill="#e94560" />
+                        <circle cx="105" cy="0" r="14" fill="#e94560" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="11">A1-ML</text>
+                    </g>
+                    <g class="agent-cluster" transform="translate(300, 220)">
+                        <circle cx="0" cy="0" r="14" fill="#40c97d" />
+                        <circle cx="35" cy="0" r="14" fill="#40c97d" />
+                        <circle cx="70" cy="0" r="14" fill="#40c97d" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="11">A2-Systems Bio</text>
+                    </g>
+                    <g class="agent-cluster" transform="translate(550, 180)">
+                        <circle cx="0" cy="0" r="14" fill="#f6e05e" />
+                        <circle cx="35" cy="0" r="14" fill="#f6e05e" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#000" font-family="Inter, sans-serif" font-size="11">A3-Immunology</text>
+                    </g>
+                    <g class="agent-cluster" transform="translate(200, 120)">
+                        <circle cx="0" cy="0" r="14" fill="#7851b4" />
+                        <circle cx="35" cy="0" r="14" fill="#7851b4" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="11">A4-Math</text>
+                    </g>
+                    <g class="agent-cluster" transform="translate(450, 120)">
+                        <circle cx="0" cy="0" r="14" fill="#ff6b35" />
+                        <circle cx="35" cy="0" r="14" fill="#ff6b35" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#000" font-family="Inter, sans-serif" font-size="11">A5-Trialist</text>
+                    </g>
+                    <g class="agent-cluster" transform="translate(700, 220)">
+                        <circle cx="0" cy="0" r="14" fill="#58a6ff" />
+                        <circle cx="35" cy="0" r="14" fill="#58a6ff" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="11">A6-Auditor</text>
+                    </g>
+                    <g class="agent-cluster" transform="translate(350, 300)">
+                        <circle cx="0" cy="0" r="14" fill="#38bdf8" />
+                        <circle cx="35" cy="0" r="14" fill="#38bdf8" />
+                        <text x="0" y="-25" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="11">A7-Report</text>
+                    </g>
+                    <!-- Brain/tumour silhouette -->
+                    <g transform="translate(620, 60)">
+                        <path d="M200,300 C250,250 300,300 350,250 C400,200 400,100 350,50 C300,0 200,0 150,50 C100,100 100,200 150,250 C200,300 200,300 200,300 Z" fill="#e94560" opacity="0.15" />
+                        <circle cx="200" cy="250" r="85" fill="#fff" opacity="0.04" />
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="overview" class="about-section">
+            <div class="section-header">
+                <h2>About This Project</h2>
+                <p>A human-governed multi-agent AI framework for computational systems oncology</p>
+            </div>
+            <div class="about-content">
+                <p>This Virtual Laboratory implements a reproducible research environment where a human Principal Scientist directs seven specialised LLM agents to analyse glioma transcriptomes, model CTLA-4-mediated signalling pathways, and generate therapeutic insights—all under rigorous human governance and audit trails.</p>
+                <p>The framework follows the <em>Virtual Lab</em> architecture (Swanson et al., Nature 2025) and the traceability principles of EmulatRx (Li et al., Nat Commun 2026). It is a <strong>standalone implementation</strong>: it does not depend on the upstream <code>virtual-lab</code> package.</p>
+                <ul class="about-features">
+                    <li><strong>Human Governance:</strong> Every decision path is traceable and auditable; only the human can approve changes to the science</li>
+                    <li><strong>Seven Specialised Agents:</strong> Machine Learning, Systems Biology, Systems Immunology, Mathematical Modeling, Computational Trialist, Scientific Auditor, and Report Writer</li>
+                    <li><strong>ODE Modeling:</strong> 33-equation CTLA-4-mediated signalling model (MAPK, PI3K/AKT/mTOR, RB, p53)</li>
+                    <li><strong>Transcriptomic Analysis:</strong> 4 cohorts, 27 pathway genes, 1,230 samples across glioma cohorts</li>
+                    <li><strong>Full Audit Trail:</strong> 62 independent checks with discrepancy reporting and ledger verification</li>
+                    <li><strong>Evidence-Labelled Claims:</strong> All agent claims tagged [ESTABLISHED], [ASSUMPTION], [PREDICTION], [HYPOTHESIS], or [UNVERIFIED] with file/table/equation citations</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="architecture" class="architecture-section">
+            <div class="section-header">
+                <h2>Architecture</h2>
+                <p>Modular, scalable multi-agent framework with human-in-the-loop governance</p>
+            </div>
+            <div class="architecture-grid">
+                <div class="arch-card">
+                    <div class="arch-icon">🎯</div>
+                    <h3>Agent Layer</h3>
+                    <p>Seven specialised AI agents, each with dedicated prompts, tools, and decision registers. Agents propose; only the human approves.</p>
+                </div>
+                <div class="arch-card">
+                    <div class="arch-icon">👥</div>
+                    <h3>Human Governance Layer</h3>
+                    <p>Human Principal Scientist reviews, validates, and directs all agent interactions. Edits recorded in <code>prompts/01_decisions_register.md</code>. SHA-256 registry ensures tamper-evident model tracking.</p>
+                </div>
+                <div class="arch-card">
+                    <div class="arch-icon">📊</div>
+                    <h3>Modeling Layer</h3>
+                    <p>Patient-specific computational tumour models integrating multi-omic data, ODE signalling dynamics, and clinical history. Concentrations derived from mean TPM × 1e‑6 / 330 (mandated formula).</p>
+                </div>
+                <div class="arch-card">
+                    <div class="arch-icon">🔄</div>
+                    <h3>Feedback & Audit Loop</h3>
+                    <p>Continuous critique-and-revision cycle. Agent A6 (Auditor) independently verifies all outputs. 62-check audit pipeline corrects findings before final reporting. Ledger at <code>runs/ledger.jsonl</code> is hash-chained for tamper evidence.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="workflow" class="workflow-section">
+            <div class="section-header">
+                <h2>Implementation Workflow (Stages 1‑10)</h2>
+                <p>Ten-stage sequential workflow from research definition to final approval package</p>
+            </div>
+            <div class="workflow-grid">
+                <div class="workflow-card">
+                    <div class="wf-number">1</div>
+                    <h3>Research Definition</h3>
+                    <p>Scope, questions, hypotheses — all agents</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">2</div>
+                    <h3>Knowledge Integration</h3>
+                    <p>Pathway biology, immune module, literature review</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">3</div>
+                    <h3>Model Examination</h3>
+                    <p>ODE equations, parameters, initial conditions</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">4</div>
+                    <h3>Implementation Simulation</h3>
+                    <p>Individual A4: run approved model (disease + monotherapy)</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">5</div>
+                    <h3>Transcriptomics</h3>
+                    <p>Individual A1: QC, clustering, candidate genes</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">6</div>
+                    <h3>Therapeutic Scenarios</h3>
+                    <p>Team: mono/combination in-silico scenarios</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">7</div>
+                    <h3>Independent Audit</h3>
+                    <p>Individual A6: 62 independent verification checks</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">8</div>
+                    <h3>Reporting</h3>
+                    <p>Individual A7: manuscript draft from verified outputs</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">9</div>
+                    <h3>Reproducibility</h3>
+                    <p>Team: archive review and decision record</p>
+                </div>
+                <div class="workflow-card">
+                    <div class="wf-number">10</div>
+                    <h3>PS Approval Package</h3>
+                    <p>Team: final collection for human principal scientist approval</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="agents" class="agents-section">
+            <div class="section-header">
+                <h2>The Seven Agents</h2>
+                <p>Each specialised LLM agent operates under human governance with evidence‑labelled claims</p>
+            </div>
+            <div class="agents-grid">
+                <div class="agent-card">
+                    <div class="agent-icon">🤖</div>
+                    <h3>A1 — Machine Learning</h3>
+                    <p>QC, PCA, clustering, differential expression, network analysis, target prioritisation, interactive HTML explorer</p>
+                    <p>Claims tagged with evidence labels; cites [file], [table], [equation]</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-icon">🔬</div>
+                    <h3>A2 — Systems Biology</h3>
+                    <p>Pathway maps, biology‑vs‑model consistency checks, literature-curated networks</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-icon">🛡️</div>
+                    <h3>A3 — Systems Immunology</h3>
+                    <p>Tumour‑immune biology, CTLA-4 module interpretation, immunotherapy response simulation</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-icon">📐</div>
+                    <h3>A4 — Mathematical</h3>
+                    <p>ODE verification, simulation (up to 1200s), Sobol sensitivity analysis, initial condition clamping</p>
+                    <p>RTKs clamped at 1e‑7 M (Decision D1)</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-icon">📊</div>
+                    <h3>A5 — Computational Trialist</h3>
+                    <p>In‑silico treatment scenarios (mono/pair/triple, dose levels 1‑3, timing). Not clinical trials.</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-icon">🔍</div>
+                    <h3>A6 — Scientific Auditor</h3>
+                    <p>Critiques every round; independent verification of all agent outputs; 62‑check audit pipeline</p>
+                    <p>Flags discrepancies; files discrepancy reports for PS decision</p>
+                </div>
+                <div class="agent-card">
+                    <div class="agent-icon">✍️</div>
+                    <h3>A7 — Report Writer</h3>
+                    <p>Meeting synthesis, manuscript drafts, traceable reports, SHA-256 manifest generation</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🧠</span>
+                    <span class="logo-text">Virtual Lab</span>
+                </div>
+                <p class="footer-desc">Human-Governed Multi-Agent AI Virtual Laboratory for Computational Systems Oncology. Research-grade, ethically governed, clinically exploratory.</p>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#architecture">Architecture</a></li>
+                        <li><a href="#workflow">Workflow</a></li>
+                        <li><a href="#agents">Agents</a></li>
+                        <li><a href="#download">Download</a></li>
+                    </ul>
+                </div>
+                <p class="footer-copyright">© 2026 Human-Governed Virtual Lab. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
